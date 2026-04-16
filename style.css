@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+
+  background-image: url('حاسبات.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header, footer {
+  background-color: rgba(0, 68, 102, 0.9);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+main section {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+  width: 80%;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  background-color: rgba(255,255,255,0.9);
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+form {
+  width: 70%;
+  margin: 30px auto;
+  background-color: rgba(255,255,255,0.9);
+  padding: 25px;
+  border-radius: 8px;
+   display: flex;
+    align-items: center;
+}
+
+button {
+  background-color: #004466;
+  color: white;
+  padding: 10px;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #ffcc00;
+  color: black;
+}
+
+
+@media (max-width: 768px) {
+  nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+  table, form {
+    width: 100%;
+  }
+
+}
